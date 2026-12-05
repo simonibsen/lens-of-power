@@ -116,4 +116,5 @@ deadlock, DOJ prosecution ban, and removal of independent litigation authority.
 that there is bipartisan agreement before any action is taken." The law exists, the
 agency exists, but the enforcement chain is architecturally disabled. Democratic form
 — campaign finance law — persists while oligarchic substance — unlimited spending
-without enforcement — operates through the designed gap)
+without enforcement — operates through the designed gap),
+[analyses/2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md](https://github.com/simonibsen/lens-of-power/blob/main/analyses/2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md) (Operational instance of the FEC four-vote design recorded above: with two commissioners since October 2025, the FEC cannot open investigations, and a 2026 coordination complaint has not moved. Of 24 complaints naming the treasurer, 22 closed without penalty against him, at least three on 3-3 deadlocks. Elections are held and contested while the funding channel into them is neither publicly attributable nor enforceable)

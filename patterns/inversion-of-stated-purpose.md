@@ -111,6 +111,7 @@ OBSERVED IN: [analyses/2026-03-10-guardian-article-north-korea-nuclear-iran-war.
 instantiation: the nonproliferation regime, designed to prevent nuclear weapons
 acquisition, produces the rational incentive for it — military enforcement against
 non-nuclear states demonstrates that nuclear possession prevents attack while
-non-possession enables it. The system produces the condition it claims to prevent.)
+non-possession enables it. The system produces the condition it claims to prevent.),
+[analyses/2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md](https://github.com/simonibsen/lens-of-power/blob/main/analyses/2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md) (Datwyler network: charitable and social-welfare forms, defined in tax law by non-electoral purposes, function as stages on a path to Super PAC electoral spending. Inferred: public filings cannot show which donor's money made up any onward transfer)
 
 EVIDENCE: evidence/2026-03-01-minab-school-strike.md

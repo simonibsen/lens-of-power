@@ -73,4 +73,5 @@ selection, confirmation campaigns, amicus coordination, and case manufacturing),
 — oligarchs captured the pre-existing employers' association in 2000, created
 taskforces that drafted legislation, secured regular presidential meetings, and
 provided "advice" to government and parliament on legislative changes; the RSPP
-functioned as the institutional vehicle for selective reform lobbying)
+functioned as the institutional vehicle for selective reform lobbying),
+[analyses/2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md](https://github.com/simonibsen/lens-of-power/blob/main/analyses/2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md) (Treasurer-for-hire at industrial scale: Thomas Datwyler is reported as treasurer of 350+ federal committees and keeps books for the charity, social-welfare group, Super PAC and campaign in the same money path. A reform advocate describes the expertise as knowing 'where all the cracks and crevices' are. Opacity is supplied by the vendor's volume rather than by a single donor's arrangement; whether coordination occurred is untested)

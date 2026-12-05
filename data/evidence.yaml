@@ -625,3 +625,20 @@ entries:
   - legal_regulatory
   - physical_coercive
   relationship: supports
+- id: 2026-12-05-axiom-10-institutional-naming-inert-without-enforcement
+  file: evidence/2026-12-05-axiom-10-institutional-naming-inert-without-enforcement.md
+  title: "Axiom 10 complication: repeated institutional naming is inert without an enforcement channel"
+  date_recorded: "2026-12-05"
+  source: "The Guardian, Dark money made darker (2026-11-01)"
+  source_url: https://www.theguardian.com/us-news/2026/nov/01/republican-campaign-funding-labyrinth
+  evidence_source_type: case_study
+  axioms:
+  - 10
+  patterns:
+  - democracy_oligarchy_coexistence
+  - wealth_defense_industry
+  layers:
+  - legal_regulatory
+  - institutional
+  - surveillance_information
+  relationship: complicates

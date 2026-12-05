@@ -4335,3 +4335,69 @@ entries:
   - technological_progress
   - market_capitalism
   - growth_imperative
+- id: 2026-12-05-guardian-article-datwyler-dark-money-treasurer-network
+  file: analyses/2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md
+  date: '2026-12-05'
+  time: ~17:30 UTC
+  source_date: '2026-11-01'
+  title: "A single treasurer across charity, social-welfare group, Super PAC and campaign — the Datwyler network and the opacity of US political finance"
+  source_name: 'The Guardian, "''Dark money made darker'': funding labyrinth conceals donors to Republican campaigns"'
+  source_type: investigation
+  position:
+  - 5
+  url: https://www.theguardian.com/us-news/2026/nov/01/republican-campaign-funding-labyrinth
+  domain:
+  - campaign_finance
+  - institutional_capture
+  layers_primary:
+  - legal_regulatory
+  - institutional
+  layers_secondary:
+  - economic
+  - surveillance_information
+  - thought_narrative
+  layers_absent: []
+  null_case: partially_plausible
+  null_case_level: "HIGH procedural (legality, shared vendors in a small market); MEDIUM competence (explains reporting errors, not routing); LOW structural (no non-power account for routing through non-profit layers before a Super PAC)"
+  adversarial: false
+  origin: null
+  ic5_flag: true
+  ic5_note: "Article covers Republican campaigns only and quotes reform advocates as experts. Training data likely overrepresents the reform-advocacy 'dark money' frame and underrepresents the civil-liberties case for donor anonymity. Democratic-side equivalents not assessed. Underlying FEC, IRS and state records not retrieved; figures are the Guardian's account."
+  cross_references:
+  - 2026-03-02-propublica-investigation-ziklag-christian-nationalist-donors
+  - 2026-02-opensecrets-report-ai-lobbying-defense-kstreet
+  - 2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation
+  patterns_matched:
+  - pattern: wealth_defense_industry
+    status: observed
+    variant: "treasurer-for-hire at industrial scale"
+    note: "One treasurer and compliance firm across 350+ federal committees, keeping books for charity, social-welfare group, Super PAC and campaign in the same money path; opacity supplied by the vendor's volume rather than by any single donor's arrangement."
+  - pattern: formal_transformation_structural_continuity
+    status: observed
+    variant: "legally separate entities operating as one path"
+    note: "Charity, social-welfare group and Super PAC registered together with sequential EINs, one address and one treasurer, plus the campaign they supported; formally separate, operationally continuous."
+  - pattern: appearance_as_structural_terrain
+    status: observed
+    variant: null
+    note: "'Educational' grant to a Super PAC; 'independent' expenditure sharing treasurer and 14 vendors with the campaign; one name (American Liberty Foundation) across three legal forms."
+  - pattern: inversion_of_stated_purpose
+    status: inferred
+    variant: "non-electoral legal forms as stages of an electoral path"
+    note: "Charitable and social-welfare forms defined by non-electoral purposes route money to Super PAC spending. Inferred: filings cannot show which donor's money moved onward."
+  - pattern: division_of_learning
+    status: observed
+    variant: "donor known to IRS and intermediary, not to voters"
+    note: "Non-profit donors are disclosed to the IRS but not the public; the Super PAC's filings name only the intermediary. The information asymmetry between funders and electorate is the service sold."
+  - pattern: democracy_oligarchy_coexistence
+    status: observed
+    variant: "enforcement suspended by quorum"
+    note: "Disclosure and coordination law persist while the FEC, with two commissioners against a four-vote threshold, cannot open investigations; 22 of 24 complaints against the treasurer closed without penalty against him, at least three on 3-3 deadlocks."
+  findings_count: 14
+  commit: null
+  domain_text: US campaign finance / dark money / non-profit tax law / FEC enforcement
+  layers_text: Legal & Regulatory (primary), Institutional (primary), Economic, Surveillance & Information, Thought & Narrative
+  null_case_text: "partially plausible (HIGH procedural — conduct may be lawful, shared treasurers and vendors common in a small market; MEDIUM competence — explains reporting failures; LOW structural — no non-power account for routing money through (c)(3) and (c)(4) layers before a Super PAC)"
+  hegemonic_contexts:
+  - western_liberal_democracy
+  - market_capitalism
+  - rule_of_law
