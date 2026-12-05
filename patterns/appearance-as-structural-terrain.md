@@ -144,4 +144,5 @@ confrontation... there is no reason why we cannot get along" — is public
 transcript calibrated for its audience. The article's own framing also operates
 as terrain: by treating the NPT regime as the natural baseline, it normalizes
 the asymmetry that permits some states nuclear weapons while others are attacked
-for pursuing them.)
+for pursuing them.),
+[analyses/2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation.md](https://github.com/simonibsen/lens-of-power/blob/main/analyses/2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation.md) (EU Deforestation Regulation: the Commission's "negligible risk" statement on the US, whose criteria the article does not report, and the "constructive engagement" statements of trade bodies form the presentational terrain on which a US carve-out and postponement proceed; the article itself juxtaposes the classification with reported involvement of major US firms in Amazon destruction)

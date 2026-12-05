@@ -126,4 +126,5 @@ over the administrative apparatus. The form changes (Schedule F replaces merit
 protections; political appointees replace career staff; absorbed offices replace
 independent oversight); the direction of control intensifies. This is the pattern
 operating prospectively rather than retrospectively — a blueprint for how to change
-institutional forms while maintaining structural continuity of executive authority)
+institutional forms while maintaining structural continuity of executive authority),
+[analyses/2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation.md](https://github.com/simonibsen/lens-of-power/blob/main/analyses/2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation.md) (EU Deforestation Regulation: the law stays on the statute book and is reported to enter application in December while its traceability goal has been revised enough that original supporters call it "dismantled" after two delays. Inferred, not observed: the article does not describe the revised design. Single-source, advocacy-originated account; the null case that the delays reflect genuine implementation difficulty is rated MEDIUM-HIGH for the delays themselves)
