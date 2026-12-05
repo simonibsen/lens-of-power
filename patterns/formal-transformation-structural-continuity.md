@@ -126,4 +126,5 @@ over the administrative apparatus. The form changes (Schedule F replaces merit
 protections; political appointees replace career staff; absorbed offices replace
 independent oversight); the direction of control intensifies. This is the pattern
 operating prospectively rather than retrospectively — a blueprint for how to change
-institutional forms while maintaining structural continuity of executive authority)
+institutional forms while maintaining structural continuity of executive authority),
+[analyses/2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md](https://github.com/simonibsen/lens-of-power/blob/main/analyses/2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md) (Datwyler network: a charity, social-welfare group and Super PAC registered together in Delaware with sequential EINs, one Wisconsin address and one treasurer, plus the campaign the Super PAC supported. Four legally separate entities operate as one money path; legal separation is the form, operational continuity the substance)

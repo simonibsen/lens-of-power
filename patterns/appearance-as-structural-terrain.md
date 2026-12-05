@@ -144,4 +144,5 @@ confrontation... there is no reason why we cannot get along" — is public
 transcript calibrated for its audience. The article's own framing also operates
 as terrain: by treating the NPT regime as the natural baseline, it normalizes
 the asymmetry that permits some states nuclear weapons while others are attacked
-for pursuing them.)
+for pursuing them.),
+[analyses/2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md](https://github.com/simonibsen/lens-of-power/blob/main/analyses/2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md) (Datwyler network: a $445,000 grant to a Super PAC described as 'educational' on the tax return; 'independent' expenditure by a Super PAC sharing its treasurer and 14 vendors with the campaign; one name (American Liberty Foundation) used for a 501(c)(3), a 501(c)(4) and a Super PAC. The labels are the terrain the money moves across)
