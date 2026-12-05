@@ -495,3 +495,11 @@
   IC-5 flag: True
   Cross-references: `2026-03-14-conversation-article-transhumanism-billionaires-tech-enhancement.md`, `2025-11-stanford-academic-paper-ai-employment-canaries.md`, `2026-05-12-guardian-article-santa-marta-fossil-fuel-summit.md`, `2026-03-26-guardian-article-hegseth-pentagon-prayer-violence.md`, `2026-03-08-guardian-article-africa-reparative-justice.md`, `2026-03-02-datasociety-policybrief-big-ai-state.md`
   File: `2026-05-28-holysee-encyclical-magnifica-humanitas-ai.md`
+
+### 2026-10-17 — US corporate lobbying of the EU Deforestation Regulation — an access inventory reported through an advocacy investigation
+  Domain: Environmental regulation / EU trade and lobbying / agribusiness commodity chains / transatlantic trade diplomacy
+  Layers: Institutional (primary), Legal & Regulatory (primary), Economic, Thought & Narrative, Surveillance & Information (traceability design, inferred); Physical & Coercive active but absent
+  Null case: partially plausible (HIGH procedural — ordinary regulator-regulated engagement on a complex rule; MEDIUM-HIGH causal — access and outcome documented but causal link not established, other contributors named; MEDIUM structural — traceability revision and country-specific treatment not easily explained by readiness alone)
+  IC-5 flag: True
+  Cross-references: `2026-02-opensecrets-report-ai-lobbying-defense-kstreet.md`, `2026-05-12-guardian-article-santa-marta-fossil-fuel-summit.md`
+  File: `2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation.md`

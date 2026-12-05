@@ -73,4 +73,5 @@ selection, confirmation campaigns, amicus coordination, and case manufacturing),
 — oligarchs captured the pre-existing employers' association in 2000, created
 taskforces that drafted legislation, secured regular presidential meetings, and
 provided "advice" to government and parliament on legislative changes; the RSPP
-functioned as the institutional vehicle for selective reform lobbying)
+functioned as the institutional vehicle for selective reform lobbying),
+[analyses/2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation.md](https://github.com/simonibsen/lens-of-power/blob/main/analyses/2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation.md) (EU Deforestation Regulation: 24 US companies, trade associations and industry organisations reported in 350+ meetings with MEPs and Commission officials, plus channels through USDA, USTR and the White House. Trade-association access apparatus rather than wealth defence in the narrow sense; the meeting count is an unvalidated proxy for influence, and Brazilian and EU-state lobbyists are named as co-contributors)

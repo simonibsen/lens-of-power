@@ -119,4 +119,5 @@ the business model — Meta knows everything about users (cross-platform, cross-
 pixel on 30% of sites, offline data, AI conversations); users know almost nothing about
 how their data is used, how algorithms affect them, or what their behavioral profile
 contains; the Privacy Policy's "transparency" language describes the extraction while
-concealing its scope)
+concealing its scope),
+[analyses/2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation.md](https://github.com/simonibsen/lens-of-power/blob/main/analyses/2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation.md) (EU Deforestation Regulation: commodity traceability is the regulation's information mechanism over supply-chain origin; its revision, inferred from the article's description of the original goal and the "dismantled" characterisation, preserves buyer and regulator blindness to origin. Inferred, not observed)
