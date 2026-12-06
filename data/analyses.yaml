@@ -4335,6 +4335,68 @@ entries:
   - technological_progress
   - market_capitalism
   - growth_imperative
+- id: 2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation
+  file: analyses/2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation.md
+  date: '2026-10-31'
+  time: ~17:30 UTC
+  source_date: '2026-10-17'
+  title: "US corporate lobbying of the EU Deforestation Regulation — an access inventory reported through an advocacy investigation"
+  source_name: 'The Guardian, "US corporate lobbyists mounted ''blitz'' to dilute landmark EU deforestation law, report finds" (reporting a Mighty Earth investigation)'
+  source_type: news_article
+  position:
+  - 5
+  - 4
+  url: https://www.theguardian.com/environment/2026/oct/17/us-corporate-lobbyists-europe-deforestation
+  domain:
+  - environment
+  layers_primary:
+  - institutional
+  - legal_regulatory
+  layers_secondary:
+  - economic
+  - thought_narrative
+  - surveillance_information
+  layers_absent:
+  - physical_coercive
+  null_case: partially_plausible
+  null_case_level: "HIGH procedural; MEDIUM-HIGH causal (access volume and outcome documented, causal link not established; article names other contributors); MEDIUM structural"
+  adversarial: false
+  origin: null
+  ic5_flag: true
+  ic5_note: "Source and training data share the Anglo-European environmental-NGO and Guardian frame in which a lobbying inventory is the unit of analysis. Underrepresented: producer-country governments and smallholders and their compliance-cost critique of the EUDR (analyst recollection, unverified here), EU-internal drivers of the delays, and EU-industry lobbying. Mighty Earth report not read; claims are the Guardian's account of it."
+  cross_references:
+  - 2026-02-opensecrets-report-ai-lobbying-defense-kstreet
+  - 2026-05-12-guardian-article-santa-marta-fossil-fuel-summit
+  patterns_matched:
+  - pattern: formal_transformation_structural_continuity
+    status: inferred
+    variant: "regulation retained, operative traceability mechanism revised through serial delay"
+    note: "The EUDR remains on the statute book and is reported to enter application in December while its traceability goal has been revised enough that original supporters call it 'dismantled'. Inferred: the article does not describe the revised design."
+  - pattern: inversion_of_stated_purpose
+    status: observed
+    variant: "support for objective alongside requests whose combined effect is postponement"
+    note: "Company and association statements affirm the regulation's objective while requesting transition periods, clarification and readiness time; the US ambassador re-describes an environmental rule as a trade-cost measure. Whether the registers are strategic rather than sincere is not established."
+  - pattern: appearance_as_structural_terrain
+    status: observed
+    variant: null
+    note: "The 'negligible risk' classification (criteria not reported) and 'constructive engagement' statements are the operating terrain on which the US carve-out and delay proceed."
+  - pattern: wealth_defense_industry
+    status: observed
+    variant: "trade-association access apparatus"
+    note: "Trade associations and public-affairs functions as an institutionalised access channel: 24 organisations, 350+ meetings reported. Meeting count is an unvalidated proxy for influence."
+  - pattern: division_of_learning
+    status: inferred
+    variant: "traceability as supply-chain legibility"
+    note: "Traceability is the regulation's information mechanism over commodity origin; its revision preserves buyer and regulator blindness to origin. Inferred from the article's description of the original goal and its revision."
+  findings_count: 12
+  commit: null
+  domain_text: Environmental regulation / EU trade and lobbying / agribusiness commodity chains / transatlantic trade diplomacy
+  layers_text: Institutional (primary), Legal & Regulatory (primary), Economic, Thought & Narrative, Surveillance & Information (traceability design, inferred); Physical & Coercive active but absent
+  null_case_text: "partially plausible (HIGH procedural — ordinary regulator-regulated engagement on a complex rule; MEDIUM-HIGH causal — access and outcome documented but causal link not established, other contributors named; MEDIUM structural — traceability revision and country-specific treatment not easily explained by readiness alone)"
+  hegemonic_contexts:
+  - market_capitalism
+  - nation_state_sovereignty
+  - growth_imperative
 - id: 2026-12-05-guardian-article-datwyler-dark-money-treasurer-network
   file: analyses/2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md
   date: '2026-12-05'

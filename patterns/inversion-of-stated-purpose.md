@@ -112,6 +112,7 @@ instantiation: the nonproliferation regime, designed to prevent nuclear weapons
 acquisition, produces the rational incentive for it — military enforcement against
 non-nuclear states demonstrates that nuclear possession prevents attack while
 non-possession enables it. The system produces the condition it claims to prevent.),
+[analyses/2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation.md](https://github.com/simonibsen/lens-of-power/blob/main/analyses/2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation.md) (EU Deforestation Regulation lobbying: company and association statements affirm the regulation's objective while requesting transition periods, clarification and readiness time; the US ambassador re-describes an environmental rule as a trade-cost measure. The gap between stated support and the combined effect of the requests is observed; whether the two registers are strategic rather than sincere is not established),
 [analyses/2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md](https://github.com/simonibsen/lens-of-power/blob/main/analyses/2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md) (Datwyler network: charitable and social-welfare forms, defined in tax law by non-electoral purposes, function as stages on a path to Super PAC electoral spending. Inferred: public filings cannot show which donor's money made up any onward transfer)
 
 EVIDENCE: evidence/2026-03-01-minab-school-strike.md
