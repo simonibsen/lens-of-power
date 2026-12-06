@@ -503,3 +503,11 @@
   IC-5 flag: True
   Cross-references: `2026-02-opensecrets-report-ai-lobbying-defense-kstreet.md`, `2026-05-12-guardian-article-santa-marta-fossil-fuel-summit.md`
   File: `2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation.md`
+
+### 2026-11-01 — A single treasurer across charity, social-welfare group, Super PAC and campaign — the Datwyler network and the opacity of US political finance
+  Domain: US campaign finance / dark money / non-profit tax law / FEC enforcement
+  Layers: Legal & Regulatory (primary), Institutional (primary), Economic, Surveillance & Information, Thought & Narrative
+  Null case: partially plausible (HIGH procedural — conduct may be lawful, shared treasurers and vendors common in a small market; MEDIUM competence — explains reporting failures; LOW structural — no non-power account for routing money through (c)(3) and (c)(4) layers before a Super PAC)
+  IC-5 flag: True
+  Cross-references: `2026-03-02-propublica-investigation-ziklag-christian-nationalist-donors.md`, `2026-02-opensecrets-report-ai-lobbying-defense-kstreet.md`, `2026-10-31-guardian-article-us-lobbyists-eu-deforestation-regulation.md`
+  File: `2026-12-05-guardian-article-datwyler-dark-money-treasurer-network.md`

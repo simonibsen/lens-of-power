@@ -350,6 +350,11 @@ entries:
     note: Company and association statements affirm the regulation's objective while requesting transition periods, clarification
       and readiness time; the US ambassador re-describes an environmental rule as a trade-cost measure. Whether the registers
       are strategic rather than sincere is not established.
+  - source_id: 2026-12-05-guardian-article-datwyler-dark-money-treasurer-network
+    source_type: analysis
+    variant: non-electoral legal forms as stages of an electoral path
+    note: 'Charitable and social-welfare forms defined by non-electoral purposes route money to Super PAC spending. Inferred:
+      filings cannot show which donor''s money moved onward.'
   - source_id: orwell-1984
     source_type: principle
     variant: null
@@ -569,10 +574,10 @@ entries:
   counter_evidence:
   - 2026-03-04-axiom-10-understanding-captured
   - 2026-03-30-axiom-7-sincere-ideology-as-power
-  confidence_ratio: 0.825
+  confidence_ratio: 0.827
   confidence_level: ESTABLISHED
-  relevant_corpus_size: 97
-  corr_count: 80
+  relevant_corpus_size: 98
+  corr_count: 81
 - id: layered_redundancy_of_control
   name: Layered Redundancy of Control
   file: patterns/layered-redundancy-of-control.md
@@ -744,9 +749,9 @@ entries:
       is the outer ditch; civil society is the fortresses and earthworks.'
   counter_evidence:
   - 2026-03-04-axiom-9-terror-beyond-compliance
-  confidence_ratio: 0.224
+  confidence_ratio: 0.222
   confidence_level: ESTABLISHED
-  relevant_corpus_size: 98
+  relevant_corpus_size: 99
   corr_count: 22
 - id: perpetual_threat_as_perpetual_justification
   name: Perpetual Threat as Perpetual Justification
@@ -877,9 +882,9 @@ entries:
     note: P10 (war framed as an inevitable feature of human nature) and P9 (force as the optimized default) sustain open-ended
       rearmament and the erosion of limits.
   counter_evidence: []
-  confidence_ratio: 0.227
+  confidence_ratio: 0.224
   confidence_level: ESTABLISHED
-  relevant_corpus_size: 97
+  relevant_corpus_size: 98
   corr_count: 22
 - id: manufactured_scarcity_as_control
   name: Manufactured Scarcity as Control
@@ -1104,9 +1109,9 @@ entries:
   - 2026-03-30-axiom-3-market-ideology-racial-displacement
   - 2026-03-30-axiom-9-agentless-structural-displacement
   - 2026-03-30-axiom-10-quantitative-understanding-no-leverage
-  confidence_ratio: 0.33
+  confidence_ratio: 0.327
   confidence_level: ESTABLISHED
-  relevant_corpus_size: 97
+  relevant_corpus_size: 98
   corr_count: 32
 - id: temporal_control
   name: Temporal Control
@@ -1139,9 +1144,9 @@ entries:
 
       transition between the two is the moment of maximum danger for democratic order'
   counter_evidence: []
-  confidence_ratio: 0.031
+  confidence_ratio: 0.03
   confidence_level: PRELIMINARY
-  relevant_corpus_size: 98
+  relevant_corpus_size: 99
   corr_count: 3
 - id: middle_stratum_trap
   name: The Middle Stratum Trap
@@ -1214,7 +1219,7 @@ entries:
   counter_evidence: []
   confidence_ratio: 0.071
   confidence_level: PRELIMINARY
-  relevant_corpus_size: 98
+  relevant_corpus_size: 99
   corr_count: 7
 - id: economy_of_violence
   name: The Economy of Violence
@@ -1263,9 +1268,9 @@ entries:
       but not lethal coercion. Temporal calibration: maximum lethality at the boundary, invisibility thereafter.'
   counter_evidence:
   - 2026-03-09-fanon-economy-of-violence-perspective-asymmetry
-  confidence_ratio: 0.056
+  confidence_ratio: 0.055
   confidence_level: PRELIMINARY
-  relevant_corpus_size: 90
+  relevant_corpus_size: 91
   corr_count: 5
 - id: appearance_as_structural_terrain
   name: Appearance as Structural Terrain
@@ -1555,6 +1560,11 @@ entries:
     variant: null
     note: The 'negligible risk' classification (criteria not reported) and 'constructive engagement' statements are the operating
       terrain on which the US carve-out and delay proceed.
+  - source_id: 2026-12-05-guardian-article-datwyler-dark-money-treasurer-network
+    source_type: analysis
+    variant: null
+    note: '''Educational'' grant to a Super PAC; ''independent'' expenditure sharing treasurer and 14 vendors with the campaign;
+      one name (American Liberty Foundation) across three legal forms.'
   - source_id: machiavelli-the-prince
     source_type: principle
     variant: null
@@ -1761,10 +1771,10 @@ entries:
   - 2026-03-04-axiom-3-contingency-beyond-three-modes
   - 2026-03-06-axiom-8-constitutive-absence
   - 2026-03-30-axiom-7-sincere-ideology-as-power
-  confidence_ratio: 0.794
+  confidence_ratio: 0.796
   confidence_level: ESTABLISHED
-  relevant_corpus_size: 97
-  corr_count: 77
+  relevant_corpus_size: 98
+  corr_count: 78
 - id: hidden_transcript
   name: The Hidden Transcript
   file: patterns/hidden-transcript.md
@@ -1851,9 +1861,9 @@ entries:
     variant: null
     note: Covert collective agreements on override levels. Sabotage as structural response to deskilling.
   counter_evidence: []
-  confidence_ratio: 0.112
+  confidence_ratio: 0.111
   confidence_level: SUPPORTED
-  relevant_corpus_size: 89
+  relevant_corpus_size: 90
   corr_count: 10
 - id: compliance_gradient
   name: The Compliance Gradient
@@ -1978,9 +1988,9 @@ entries:
   - 2026-03-15-axiom-9-structural-violence-compliance-visible
   - 2026-03-24-axiom-9-ai-displacement-compliance-visible
   - 2026-03-30-axiom-9-agentless-structural-displacement
-  confidence_ratio: 0.173
+  confidence_ratio: 0.172
   confidence_level: SUPPORTED
-  relevant_corpus_size: 98
+  relevant_corpus_size: 99
   corr_count: 17
 - id: ideological_judo
   name: Ideological Judo
@@ -2058,9 +2068,9 @@ entries:
     variant: null
     note: Squatters invoked American democratic values (free land, anti-monopoly) against rancheros to legitimate dispossession.
   counter_evidence: []
-  confidence_ratio: 0.092
+  confidence_ratio: 0.091
   confidence_level: PRELIMINARY
-  relevant_corpus_size: 98
+  relevant_corpus_size: 99
   corr_count: 9
 - id: double_performance
   name: The Double Performance
@@ -2154,9 +2164,9 @@ entries:
     variant: null
     note: Operators performing compliance while exercising control through override manipulation and selective sabotage.
   counter_evidence: []
-  confidence_ratio: 0.122
+  confidence_ratio: 0.121
   confidence_level: SUPPORTED
-  relevant_corpus_size: 98
+  relevant_corpus_size: 99
   corr_count: 12
 - id: relay_class
   name: The Relay Class
@@ -2227,7 +2237,7 @@ entries:
   counter_evidence: []
   confidence_ratio: 0.071
   confidence_level: PRELIMINARY
-  relevant_corpus_size: 98
+  relevant_corpus_size: 99
   corr_count: 7
 - id: constitutive_violence
   name: Constitutive Violence
@@ -2411,9 +2421,9 @@ entries:
   counter_evidence:
   - 2026-03-15-axiom-9-structural-violence-compliance-visible
   - 2026-03-30-axiom-3-market-ideology-racial-displacement
-  confidence_ratio: 0.247
+  confidence_ratio: 0.245
   confidence_level: ESTABLISHED
-  relevant_corpus_size: 97
+  relevant_corpus_size: 98
   corr_count: 24
 - id: three_phases_of_cultural_resistance
   name: The Three Phases of Cultural Resistance
@@ -2451,9 +2461,9 @@ entries:
 
       control and resistance'
   counter_evidence: []
-  confidence_ratio: 0.021
+  confidence_ratio: 0.02
   confidence_level: PRELIMINARY
-  relevant_corpus_size: 97
+  relevant_corpus_size: 98
   corr_count: 2
 - id: real_time_narrative_saturation
   name: Real-Time Narrative Saturation
@@ -2558,9 +2568,9 @@ entries:
     note: 'Hegemonic dreamwork: contradictions are absorbed through confabulation rather than confronted. The system rewrites
       its history in real time, asserting one narrative today and its opposite tomorrow without rupture.'
   counter_evidence: []
-  confidence_ratio: 0.191
+  confidence_ratio: 0.189
   confidence_level: SUPPORTED
-  relevant_corpus_size: 89
+  relevant_corpus_size: 90
   corr_count: 17
 - id: serial_regime_change
   name: Serial Regime Change
@@ -2664,9 +2674,9 @@ entries:
     note: Venezuela attack (January 3) → Greenland demand (January 4). Same military intervention posture applied serially,
       moving from non-allied state to allied territory.
   counter_evidence: []
-  confidence_ratio: 0.175
+  confidence_ratio: 0.173
   confidence_level: SUPPORTED
-  relevant_corpus_size: 97
+  relevant_corpus_size: 98
   corr_count: 17
 - id: unprecedented_as_sanctuary
   name: The Unprecedented as Sanctuary
@@ -2753,9 +2763,9 @@ entries:
     note: 'P4: technical capability is treated as self-authorizing and change is ''presented as necessary and inevitable'',
       operating ahead of norms and institutions.'
   counter_evidence: []
-  confidence_ratio: 0.133
+  confidence_ratio: 0.131
   confidence_level: SUPPORTED
-  relevant_corpus_size: 98
+  relevant_corpus_size: 99
   corr_count: 13
 - id: dispossession_cycle
   name: The Dispossession Cycle
@@ -2847,9 +2857,9 @@ entries:
 
       resist t...'
   counter_evidence: []
-  confidence_ratio: 0.082
+  confidence_ratio: 0.081
   confidence_level: PRELIMINARY
-  relevant_corpus_size: 98
+  relevant_corpus_size: 99
   corr_count: 8
 - id: division_of_learning
   name: The Division of Learning
@@ -2951,6 +2961,11 @@ entries:
     variant: traceability as supply-chain legibility
     note: Traceability is the regulation's information mechanism over commodity origin; its revision preserves buyer and regulator
       blindness to origin. Inferred from the article's description of the original goal and its revision.
+  - source_id: 2026-12-05-guardian-article-datwyler-dark-money-treasurer-network
+    source_type: analysis
+    variant: donor known to IRS and intermediary, not to voters
+    note: Non-profit donors are disclosed to the IRS but not the public; the Super PAC's filings name only the intermediary.
+      The information asymmetry between funders and electorate is the service sold.
   - source_id: zuboff-age-of-surveillance-capitalism
     source_type: principle
     variant: null
@@ -3061,10 +3076,10 @@ entries:
       derived from Zuboff (Position 5).'
   counter_evidence:
   - 2026-03-30-axiom-10-quantitative-understanding-no-leverage
-  confidence_ratio: 0.323
+  confidence_ratio: 0.33
   confidence_level: ESTABLISHED
-  relevant_corpus_size: 96
-  corr_count: 31
+  relevant_corpus_size: 97
+  corr_count: 32
 - id: anticipatory_obedience
   name: Anticipatory Obedience
   file: patterns/anticipatory-obedience.md
@@ -3273,9 +3288,9 @@ entries:
   counter_evidence:
   - 2026-03-04-axiom-9-terror-beyond-compliance
   - 2026-03-24-axiom-9-ai-displacement-compliance-visible
-  confidence_ratio: 0.361
+  confidence_ratio: 0.357
   confidence_level: ESTABLISHED
-  relevant_corpus_size: 97
+  relevant_corpus_size: 98
   corr_count: 35
 - id: institutional_abdication
   name: Institutional Abdication
@@ -3434,9 +3449,9 @@ entries:
   counter_evidence:
   - 2026-03-12-axiom-7-ntsb-stated-purpose-matches-function
   - 2026-03-24-axiom-9-ai-displacement-compliance-visible
-  confidence_ratio: 0.261
+  confidence_ratio: 0.258
   confidence_level: ESTABLISHED
-  relevant_corpus_size: 92
+  relevant_corpus_size: 93
   corr_count: 24
 - id: peacetime_ratchet
   name: The Peacetime Ratchet
@@ -3590,9 +3605,9 @@ entries:
   counter_evidence:
   - 2026-03-04-axiom-5-concentration-normative-complexity
   - 2026-03-04-compression-scandinavian-jubilee-counter
-  confidence_ratio: 0.188
+  confidence_ratio: 0.186
   confidence_level: SUPPORTED
-  relevant_corpus_size: 96
+  relevant_corpus_size: 97
   corr_count: 18
 - id: compression_through_destruction
   name: Compression Through Destruction
@@ -3637,9 +3652,9 @@ entries:
       Hartmann''s Progressive Era/New...'
   counter_evidence:
   - 2026-03-04-compression-scandinavian-jubilee-counter
-  confidence_ratio: 0.031
+  confidence_ratio: 0.03
   confidence_level: PRELIMINARY
-  relevant_corpus_size: 98
+  relevant_corpus_size: 99
   corr_count: 3
 - id: wealth_defense_industry
   name: The Wealth Defense Industry
@@ -3707,6 +3722,12 @@ entries:
     variant: trade-association access apparatus
     note: 'Trade associations and public-affairs functions as an institutionalised access channel: 24 organisations, 350+
       meetings reported. Meeting count is an unvalidated proxy for influence.'
+  - source_id: 2026-12-05-guardian-article-datwyler-dark-money-treasurer-network
+    source_type: analysis
+    variant: treasurer-for-hire at industrial scale
+    note: One treasurer and compliance firm across 350+ federal committees, keeping books for charity, social-welfare group,
+      Super PAC and campaign in the same money path; opacity supplied by the vendor's volume rather than by any single donor's
+      arrangement.
   - source_id: winters-oligarchy
     source_type: principle
     variant: null
@@ -3790,11 +3811,12 @@ entries:
     variant: international wealth-defense architecture
     note: IMF, World Bank, WTO, TRIPS as the international-scale equivalent of the wealth-defense industry. G8 majority share
       of IMF/World Bank votes; market-size-determined WTO bargaining power; 97% Northern patent control bolstered by TRIPS.
-  counter_evidence: []
-  confidence_ratio: 0.198
-  confidence_level: SUPPORTED
-  relevant_corpus_size: 96
-  corr_count: 19
+  counter_evidence:
+  - 2026-12-05-axiom-10-institutional-naming-inert-without-enforcement
+  confidence_ratio: 0.206
+  confidence_level: ESTABLISHED
+  relevant_corpus_size: 97
+  corr_count: 20
 - id: democracy_oligarchy_coexistence
   name: Democracy-Oligarchy Coexistence
   file: patterns/democracy-oligarchy-coexistence.md
@@ -3902,6 +3924,12 @@ entries:
       Challenges the pattern''s application beyond civil oligarchy. Corroborated by Guriev-Rachinsky (structural vulnerability)
       and Schimpfössl (state ultimate authority). Pattern requires boundary condition stating mechanism depends on independent
       legal-institutional framework.'
+  - source_id: 2026-12-05-guardian-article-datwyler-dark-money-treasurer-network
+    source_type: analysis
+    variant: enforcement suspended by quorum
+    note: Disclosure and coordination law persist while the FEC, with two commissioners against a four-vote threshold, cannot
+      open investigations; 22 of 24 complaints against the treasurer closed without penalty against him, at least three on
+      3-3 deadlocks.
   - source_id: winters-oligarchy
     source_type: principle
     variant: null
@@ -3978,10 +4006,11 @@ entries:
       the states nominally regulating them, without corresponding accountability.'
   counter_evidence:
   - 2026-03-04-axiom-5-concentration-normative-complexity
-  confidence_ratio: 0.306
+  - 2026-12-05-axiom-10-institutional-naming-inert-without-enforcement
+  confidence_ratio: 0.313
   confidence_level: ESTABLISHED
-  relevant_corpus_size: 98
-  corr_count: 30
+  relevant_corpus_size: 99
+  corr_count: 31
 - id: moral_infrastructure_of_economic_power
   name: The Moral Infrastructure of Economic Power
   file: patterns/moral-infrastructure-of-economic-power.md
@@ -4080,9 +4109,9 @@ entries:
       The productivity-wage account moralizes the wage differential ('productive people deserve higher wages') while empirical
       productivity data refutes the productivity claim.
   counter_evidence: []
-  confidence_ratio: 0.124
+  confidence_ratio: 0.122
   confidence_level: SUPPORTED
-  relevant_corpus_size: 97
+  relevant_corpus_size: 98
   corr_count: 12
 - id: capture_pipeline
   name: The Capture Pipeline
@@ -4252,9 +4281,9 @@ entries:
     note: TRIPS as Northern firm preferences enforced through WTO institutional process. Structural adjustment conditionalities
       as IMF/World Bank policy enforcement of Northern interests. Capture pipeline at international scale.
   counter_evidence: []
-  confidence_ratio: 0.25
+  confidence_ratio: 0.247
   confidence_level: ESTABLISHED
-  relevant_corpus_size: 96
+  relevant_corpus_size: 97
   corr_count: 24
 - id: formal_transformation_structural_continuity
   name: Formal Transformation, Structural Continuity
@@ -4360,6 +4389,11 @@ entries:
     note: 'The EUDR remains on the statute book and is reported to enter application in December while its traceability goal
       has been revised enough that original supporters call it ''dismantled''. Inferred: the article does not describe the
       revised design.'
+  - source_id: 2026-12-05-guardian-article-datwyler-dark-money-treasurer-network
+    source_type: analysis
+    variant: legally separate entities operating as one path
+    note: Charity, social-welfare group and Super PAC registered together with sequential EINs, one address and one treasurer,
+      plus the campaign they supported; formally separate, operationally continuous.
   - source_id: cobb-most-southern-place-on-earth
     source_type: principle
     variant: null
@@ -4458,10 +4492,10 @@ entries:
     note: Colonial extraction continues across formal independence. Form changes from direct rule to trade structure, monetary
       institutions, and patent monopoly. Empirically quantified across the post-colonial period as continuous net drain.
   counter_evidence: []
-  confidence_ratio: 0.316
+  confidence_ratio: 0.323
   confidence_level: ESTABLISHED
-  relevant_corpus_size: 98
-  corr_count: 31
+  relevant_corpus_size: 99
+  corr_count: 32
 - id: structural_demand_for_propaganda
   name: The Structural Demand for Propaganda
   file: patterns/structural-demand-for-propaganda.md
@@ -4530,9 +4564,9 @@ entries:
       The system is sustained through its subjects'' need for coherence, even dysfunctional coherence.'
   counter_evidence:
   - 2026-03-09-propaganda-demand-symmetry-axiom-tension
-  confidence_ratio: 0.082
+  confidence_ratio: 0.081
   confidence_level: PRELIMINARY
-  relevant_corpus_size: 98
+  relevant_corpus_size: 99
   corr_count: 8
 - id: categorical_blindness
   name: Categorical Blindness
@@ -4570,7 +4604,7 @@ entries:
   - 2026-03-06-axiom-8-constitutive-absence
   confidence_ratio: 0.022
   confidence_level: PRELIMINARY
-  relevant_corpus_size: 89
+  relevant_corpus_size: 90
   corr_count: 2
 - id: boomerang
   name: The Boomerang
@@ -4653,7 +4687,7 @@ entries:
     note: 'P7: extraction methods concentrated at structurally fragile, geopolitically marginal regions generate ''the new
       rare earths of power''; colonialism in dematerialized form, often under the pretext of aid.'
   counter_evidence: []
-  confidence_ratio: 0.104
+  confidence_ratio: 0.103
   confidence_level: SUPPORTED
-  relevant_corpus_size: 96
+  relevant_corpus_size: 97
   corr_count: 10
